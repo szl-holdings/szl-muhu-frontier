@@ -27,6 +27,10 @@ literal translation of genetics.
 **Stage:** SOURCE-IMPLEMENTED / SYNTHETIC TESTED. **Clinical, biomedical,
 gene-therapy and flagship-model qualification: NOT ESTABLISHED.**
 
+## Scope and data boundary
+
+MUHU is not a clinical tool. It is an original, nonclinical, independent research platform for scientific-method education and training-data integrity. The v2 candidate consists of entirely invented research records. The preview exposes no patient information, genetic sequences, collaborator recordings, unpublished laboratory documents, or medical-treatment guidance. Only the train split is published; validation and test records remain in private owner evidence until independently evaluated.
+
 ## Release proof, developers and publication paths
 
 - [Investor-facing evidence and honest readiness](https://szlholdings-szl-muhu-frontier.hf.space/proof)
@@ -308,3 +312,14 @@ training is not evaluation, and evaluation is not clinical qualification.
 **License:** MIT (software); CC BY 4.0 (original synthetic training
 examples). All content belongs to SZL Holdings except linked external
 references, which are not redistributed.
+
+
+
+## What this is NOT
+
+- Clinical, biomedical, gene-therapy, and flagship-model qualification is not established.
+- No model has been trained on the new v2 curriculum, and building the dataset does not perform model training.
+- The public generation policy does not establish secret, independent, prospective, or blinded generalization.
+- A successful website response, green GitHub workflow, HTTP 402 challenge, or wheel build does not establish verified Cloudflare revenue, a PyPI release, clinical approval, or a trained research model.
+- `szl-muhu-evidence==0.1.0` is not yet published to PyPI, and the public technical methods note is an unreviewed draft.
+- The proof page is a frozen as-of snapshot; a historical SHA must not be called current without checking it again.

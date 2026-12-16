@@ -67,4 +67,4 @@ the synthetic test reconstructable; no independent blinded results.
 Source and current status:
 https://github.com/szl-holdings/szl-muhu-frontier
 and
-https://github.com/szl-holdings/szl-gpu-bridge/pull/228.
+`szl-holdings/szl-gpu-bridge/pull/228` (private repository; link removed).

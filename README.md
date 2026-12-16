@@ -58,7 +58,7 @@ curriculum, and no active SZL flagship trainer has been changed.
 The first MUHU prototype exposed an important exact-input validation
 leakage defect: repeated research-gate input patterns appeared in its
 train/validation/test splits. The reviewed hold is
-[Bridge PR #228](https://github.com/szl-holdings/szl-gpu-bridge/pull/228).
+Bridge PR #228 (`szl-holdings/szl-gpu-bridge/pull/228`, private repository; link removed).
 
 MUHU **v2** is a **new, separate** source-controlled training-data
 candidate, not a silent replacement or retroactive repair of v1.
@@ -119,7 +119,7 @@ model's user prompt. No validation/test row is allowed in training.
 - [Vidal-Gadea Lab](https://agvg75.github.io/lab/) is referenced with no use of unpublished biology records. The shared methodological protocol remains independently governed and unfrozen.
 - [WWOX public literature](https://pubmed.ncbi.nlm.nih.gov/?term=WWOX) is cited as context only. MUHU v2 does not predict genomic variants, cell pathology, off-target effects, or gene-therapy efficacy.
 - Canonical training ownership remains
-  [szl-gpu-bridge](https://github.com/szl-holdings/szl-gpu-bridge);
+  szl-gpu-bridge (`szl-holdings/szl-gpu-bridge`, private repository; link removed);
   MUHU v2 does not inject into Flagship54, restart a GPU lane, create
   a paid job or override its completion guard.
 

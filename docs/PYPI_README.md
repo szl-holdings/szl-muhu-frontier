@@ -67,7 +67,7 @@ gene–disease causality or therapeutic effectiveness from PubMed titles.
 - HF hosted preview: https://huggingface.co/spaces/SZLHOLDINGS/szl-muhu-frontier
 - Training data: https://huggingface.co/datasets/SZLHOLDINGS/muhu-methodology-sft-v2
 - Public failed-model evaluation: https://github.com/szl-holdings/szl-muhu-frontier/blob/main/research/muhu_v3/RESULTS_20261117.md
-- Owner training HOLD: https://github.com/szl-holdings/szl-gpu-bridge/pull/228
+- Owner training HOLD: `szl-holdings/szl-gpu-bridge/pull/228` (private repository; link removed)
 - Release governance: https://github.com/szl-holdings/szl-muhu-frontier/blob/main/docs/release/RELEASE_ADMISSION.md
 
 The hosted application needs a full **repository checkout and pinned
